@@ -176,7 +176,7 @@ You can use your own image dataset by placing the images in the input directory 
 
 ## 👨‍💻 Author
 
-**Adarsh B M**
+**Adarsha B M**
 
 GitHub: https://github.com/adarshbm07
 
